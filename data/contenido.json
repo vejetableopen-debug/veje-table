@@ -1,0 +1,161 @@
+{
+  "bioprotect": {
+    "title": "Veje Tablet Open BioProtect",
+    "description": "Abono líquido orgánico fermentado que aporta nutrientes y ayuda a disminuir la presencia de plagas de forma natural.",
+    "materiales": [
+      "10 kg de estiércol de vaca o cuy.",
+      "5 kg de tierra fértil.",
+      "2½ kg de ceniza de madera.",
+      "2 litros de melaza.",
+      "20 litros de agua.",
+      "50 g de ajo triturado.",
+      "500 g de ají picante triturado.",
+      "500 g de eucalipto.",
+      "Un balde o bidón con tapa."
+    ],
+    "instrucciones": [
+      {
+        "numero": "1",
+        "paso": "Coloca el estiércol y el compost en el recipiente."
+      },
+      {
+        "numero": "2",
+        "paso": "Agrega la ceniza y mezcla bien."
+      },
+      {
+        "numero": "3",
+        "paso": "Disuelve la melaza en el agua y viértela sobre la mezcla."
+      },
+      {
+        "numero": "4",
+        "paso": "Incorpora el ajo, el ají y las hojas de neem o eucalipto trituradas."
+      },
+      {
+        "numero": "5",
+        "paso": "Mezcla todo hasta obtener una preparación uniforme."
+      },
+      {
+        "numero": "6",
+        "paso": "Tapa el recipiente dejando una pequeña salida para los gases."
+      },
+      {
+        "numero": "7",
+        "paso": "Deja fermentar entre 10 y 15 días removiendo una vez al día."
+      },
+      {
+        "numero": "8",
+        "paso": "Antes de usar cuela la mezcla."
+      },
+      {
+        "numero": "9",
+        "paso": "Diluye un litro del preparado en diez litros de agua y aplícalo alrededor de los cultivos cada siete o quince días."
+      }
+    ],
+    "beneficios": [
+      "Aporta nutrientes al suelo.",
+      "Mejora la fertilidad.",
+      "Favorece microorganismos beneficiosos.",
+      "Ayuda a disminuir algunas plagas.",
+      "Reduce el uso de fertilizantes químicos.",
+      "Es económico.",
+      "Es amigable con el medio ambiente."
+    ],
+    "nota": "Este preparado ayuda a disminuir la presencia de algunas plagas, pero no las elimina completamente. Para obtener mejores resultados debe combinarse con otras prácticas agrícolas como la rotación de cultivos y el monitoreo constante."
+  },
+  "bioterra": {
+    "title": "Veje Tablet Open BioTerra",
+    "description": "Compost orgánico sólido diseñado para mejorar la estructura del suelo y aumentar la producción agrícola.",
+    "materiales": [
+      "20 kg de estiércol de vaca o cuy.",
+      "10 kg de restos vegetales.",
+      "5 kg de tierra fértil.",
+      "2 kg de ceniza de madera.",
+      "1 kg de humus de lombriz.",
+      "20 litros de agua.",
+      "Una pala.",
+      "Un recipiente grande o un balde."
+    ],
+    "instrucciones": [
+      {
+        "numero": "1",
+        "paso": "Coloca una capa de restos vegetales."
+      },
+      {
+        "numero": "2",
+        "paso": "Agrega una capa de estiércol."
+      },
+      {
+        "numero": "3",
+        "paso": "Incorpora tierra fértil y ceniza."
+      },
+      {
+        "numero": "4",
+        "paso": "Agrega humus de lombriz."
+      },
+      {
+        "numero": "5",
+        "paso": "Humedece sin encharcar."
+      },
+      {
+        "numero": "6",
+        "paso": "Repite las capas."
+      },
+      {
+        "numero": "7",
+        "paso": "Remueve cada cinco u ocho días."
+      },
+      {
+        "numero": "8",
+        "paso": "Deja compostar entre cuarenta y cinco y sesenta días."
+      },
+      {
+        "numero": "9",
+        "paso": "Aplica alrededor de las plantas o antes de sembrar."
+      }
+    ],
+    "beneficios": [
+      "Aumenta la fertilidad.",
+      "Favorece raíces fuertes.",
+      "Mejora la estructura del suelo.",
+      "Incrementa la retención de agua.",
+      "Estimula microorganismos.",
+      "Reduce fertilizantes químicos.",
+      "Produce cultivos más saludables."
+    ]
+  },
+  "biohuerto": [
+    {
+      "tipo": "Plantas medicinales",
+      "descripcion": "Las plantas medicinales son aquellas que poseen propiedades terapéuticas y se utilizan para prevenir, aliviar o curar enfermedades de forma natural. Son fundamentales en la medicina tradicional y alternativa.",
+      "ejemplos": ["Manzanilla", "Hierbabuena", "Sábila", "Romero", "Menta"],
+      "imagen": "images/medicinales.png"
+    },
+    {
+      "tipo": "Plantas ornamentales",
+      "descripcion": "Las plantas ornamentales son cultivadas principalmente por su belleza estética. Se utilizan para decorar espacios, crear ambientes agradables y mejorar la calidad visual de jardines y hogares.",
+      "ejemplos": ["Rosas", "Gardenias", "Begonias", "Lirios", "Orquídeas"],
+      "imagen": "images/ornamentales.png"
+    },
+    {
+      "tipo": "Plantas florales",
+      "descripcion": "Las plantas florales son aquellas que producen flores vistosas y atractivas. Son importantes para la polinización, la producción de semillas y atraen a insectos beneficiosos para el huerto.",
+      "ejemplos": ["Girasol", "Margaritas", "Claveles", "Petunias", "Tulipanes"],
+      "imagen": "images/florales.png"
+    },
+    {
+      "tipo": "Hortalizas",
+      "descripcion": "Las hortalizas son plantas cultivadas para obtener alimentos nutritivos y frescos. Son esenciales en una dieta equilibrada y se pueden producir en huertos domésticos de forma sostenible.",
+      "ejemplos": ["Tomate", "Lechuga", "Zanahoria", "Pepino", "Cebolla"],
+      "imagen": "images/hortalizas.png"
+    }
+  ],
+  "contacto": {
+    "email": "vejetableopen@gmail.com",
+    "telefono": "+51 946 725 837",
+    "redes": {
+      "facebook": "https://facebook.com/vejetabletopen",
+      "instagram": "https://instagram.com/vejetabletopen",
+      "twitter": "https://twitter.com/vejetabletopen"
+    }
+  }
+}
